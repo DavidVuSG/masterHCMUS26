@@ -152,7 +152,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Khung chương trình | xong | `docs/khung-chuong-trinh-pt2.md` | – |
 | Triết học (MTR) | chưa mở | – | hỏi Phòng ĐT SĐH |
 | Tiếng Anh Bậc 4 | ôn thi | thi 01/2027 | tối T2–T6, 60–90 phút |
-| Theo dõi thông báo SĐH | đang chạy, mỗi ngày 17g36 | `docs/thong-bao-sdh.md` | thông báo mới → ghi nhật ký, cập nhật kế hoạch nếu liên quan, tự merge, báo điện thoại |
+| Theo dõi thông báo SĐH | đang chạy, mỗi ngày 17g36 | `docs/thong-bao-sdh.md` | chỉ thông báo liên quan cao học khóa 2026 (bỏ NCS, tài năng, khóa cũ) → ghi nhật ký, cập nhật kế hoạch nếu liên quan, tự merge, báo điện thoại |
 | Lịch nhắc đóng học phí | đã tạo | Google Calendar vuquangnguyen2022@gmail.com: 21/12/2026 8g00 và 25/12/2026 8g00 | 2 bản trùng trong lịch "local account" trên điện thoại chưa xóa (chờ user đồng ý) |
 
 ## 11. Next steps
