@@ -61,8 +61,12 @@ Thời điểm đăng ký đề tài và giảng viên hướng dẫn: theo thô
 
 - [x] 12/2026 – Đăng ký HK1: 4 môn, 11 TC
 - [ ] **21/12/2026 – 25/12/2026 – Đóng học phí HK1** (thông báo cho học viên khóa 2026). Ước tính 18.205.000 đ; kiểm tra số chính thức ở mục "Học phí" trên Student@HCMUS trước khi chuyển tiền
+- [ ] **26/12/2026 – Buổi học đầu tiên** (thứ 7: MGD 8g30, MVL168 13g00 · chủ nhật 27/12: MVL153 8g30, MNC 13g00)
 - [ ] 12/2026 – Hỏi Phòng ĐT Sau đại học: lịch Triết học, tổng TC toàn khóa, hạn rút môn, điều kiện học bổng 179
 - [ ] 01/2027 – Thi tiếng Anh
+- [ ] 25/01/2027 – 14/02/2027 – Nghỉ Tết Nguyên Đán
+- [ ] 15/02/2027 – 28/03/2027 – Học tiếp HP1 (6 tuần)
+- [ ] **05/04/2027 – 18/04/2027 – Thi kết thúc HP1** (cả 4 môn vấn đáp)
 - [ ] Đầu HK2 – Đăng ký 4 môn theo lộ trình (+ Triết học nếu mở)
 - [ ] HK2 – Chốt giảng viên hướng dẫn và đề cương luận văn
 - [ ] HK3 – Thực hiện luận văn

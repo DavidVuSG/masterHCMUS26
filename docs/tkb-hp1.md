@@ -1,0 +1,44 @@
+# Thời khóa biểu Học phần 1 – Lớp cao học khóa 36/2026
+
+Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. Nguồn: file thời khóa biểu chính thức "TKB_HP1_KHOA_36 - VLKT_GDVLTN" (nhận ngày 18/12/2026).
+
+## Các môn
+
+| STT | Mã | Môn | TC | Giảng viên | Ngày học | Phòng | Thi | Sĩ số |
+|---|---|---|---|---|---|---|---|---|
+| 1 | MGD | Phương pháp giảng dạy tích cực | 3 | TS. Vũ Quang Tuyên | Thứ 7 (8g30) | F111 | Vấn đáp | 21 |
+| 2 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 (13g00) | Chưa có | Vấn đáp | 20 |
+| 3 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật (8g30) | F205b | Vấn đáp | 20 |
+| 4 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật (13g00) | I92 | Vấn đáp | 20 |
+
+- Cả 4 môn đều có lớp trên Moodle. Email giảng viên có trong file thời khóa biểu gốc.
+- Ghi chú của trường: lớp nào chưa có phòng sẽ được cập nhật sau, học viên theo dõi trang web của Khoa/Bộ môn phụ trách chuyên ngành.
+
+## Thời gian
+
+| Giai đoạn | Thời gian |
+|---|---|
+| Học chuyên môn (5 tuần) | 21/12/2026 – 24/01/2027 |
+| Nghỉ Tết Nguyên Đán | 25/01/2027 – 14/02/2027 |
+| Học chuyên môn (6 tuần) | 15/02/2027 – 28/03/2027 |
+| Thi kết thúc học phần | 05/04/2027 – 18/04/2027 |
+
+## Ngày từng buổi
+
+Tự suy từ các khoảng thời gian trên (thời khóa biểu chỉ ghi thứ trong tuần); nếu giảng viên đổi lịch thì theo thông báo của lớp.
+
+| Buổi | Thứ 7: MGD 8g30 · MVL168 13g00 | Chủ nhật: MVL153 8g30 · MNC 13g00 |
+|---|---|---|
+| 1 | 26/12/2026 | 27/12/2026 |
+| 2 | 02/01/2027 | 03/01/2027 |
+| 3 | 09/01/2027 | 10/01/2027 |
+| 4 | 16/01/2027 | 17/01/2027 |
+| 5 | 23/01/2027 | 24/01/2027 |
+| – | *Nghỉ Tết 25/01 – 14/02/2027* | |
+| 6 | 20/02/2027 | 21/02/2027 |
+| 7 | 27/02/2027 | 28/02/2027 |
+| 8 | 06/03/2027 | 07/03/2027 |
+| 9 | 13/03/2027 | 14/03/2027 |
+| 10 | 20/03/2027 | 21/03/2027 |
+| 11 | 27/03/2027 | 28/03/2027 |
+| Thi | 05/04 – 18/04/2027 | |
