@@ -37,6 +37,8 @@ Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC**
 
 Đơn giá chương trình thường: **1.655.000 đ/tín chỉ**.
 
+> 📢 **Hạn đóng học phí HK1: 21/12/2026 – 25/12/2026** (thông báo cho học viên khóa 2026). Kiểm tra số tiền chính thức ở mục "Học phí" trên Student@HCMUS trước khi chuyển.
+
 | Khoản | TC | Số tiền |
 |---|---|---|
 | Học kỳ 1 (4 môn) | 11 | 18.205.000 đ |
@@ -48,11 +50,19 @@ Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC**
 ## Việc cần làm
 
 - [x] Đăng ký học phần HK1 (4 môn, 11 TC)
+- [ ] **Đóng học phí HK1 từ 21/12/2026 đến 25/12/2026** (ước tính 18.205.000 đ)
 - [ ] Hỏi Phòng ĐT Sau đại học: lịch Triết học (MTR), tổng tín chỉ toàn khóa, hạn rút môn, điều kiện học bổng 179
 - [ ] Thi tiếng Anh (dự kiến 01/2027) – chuẩn đầu ra Bậc 4 khi tốt nghiệp
 - [ ] Kỳ sau: đối chiếu danh sách lớp mở với khung, xếp 4 buổi thứ 7 – chủ nhật
 
 ## Tài liệu
 
+- [Kế hoạch học tập toàn khóa](docs/ke-hoach.md) – lộ trình 4 học kỳ, học phí từng kỳ, luận văn, tiếng Anh, lịch tuần
 - [Khung chương trình](docs/khung-chuong-trinh-pt2.md)
-- [Kế hoạch các kỳ sau và hướng luận văn](docs/ke-hoach.md)
+- [Handoff](docs/handoff.md) – file tóm tắt để tiếp tục trong một cuộc trò chuyện mới với Claude
+
+## Liên kết
+
+- Phòng ĐT Sau đại học: https://sdh.hcmus.edu.vn/ – theo dõi thông báo lớp Triết học, học phí, lịch thi
+- Thông báo đóng học phí khóa 2026 (21/12/2026 – 25/12/2026): https://www.facebook.com/share/1FmrA8CMgZ/
+- Thông tin học bổng Sau đại học: https://sdh.hcmus.edu.vn/thong-tin-hoc-bong/
