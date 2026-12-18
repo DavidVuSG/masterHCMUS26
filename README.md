@@ -5,7 +5,7 @@ Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM (HCMUS) · Khóa 2026 đợt 2 (
 
 ## Học kỳ 1 – đã đăng ký ✅
 
-Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC** (Học phần 1 khoá 36/2026).
+Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC** (Học phần 1 khoá 36/2026) – **khớp 100% thời khóa biểu chính thức** của lớp Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm.
 
 | STT | Mã | Môn | TC | Giảng viên | Lịch | Phòng | Thi | Thuộc khung |
 |---|---|---|---|---|---|---|---|---|
@@ -13,6 +13,17 @@ Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC**
 | 2 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật, 13g00 | I92 | Vấn đáp | B.1 bắt buộc |
 | 3 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật, 8g30 | F205B | Vấn đáp | B.2 mục 2 |
 | 4 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7, 13g00 | Thông báo sau | Vấn đáp | B.2 mục 10 |
+
+### Thời gian học HP1 (theo thời khóa biểu chính thức)
+
+| Giai đoạn | Thời gian |
+|---|---|
+| Học chuyên môn (5 tuần) | 21/12/2026 – 24/01/2027 · **buổi đầu: thứ 7 26/12 và chủ nhật 27/12/2026** |
+| Nghỉ Tết Nguyên Đán | 25/01/2027 – 14/02/2027 |
+| Học chuyên môn (6 tuần) | 15/02/2027 – 28/03/2027 |
+| Thi kết thúc học phần | 05/04/2027 – 18/04/2027 |
+
+Mỗi môn 11 buổi. Phòng MVL168 chưa có – theo dõi trang web Khoa/Bộ môn. Ngày từng buổi: [docs/tkb-hp1.md](docs/tkb-hp1.md).
 
 ### Lịch tuần
 
