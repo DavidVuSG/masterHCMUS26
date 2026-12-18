@@ -59,6 +59,7 @@ Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC**
 
 - [Kế hoạch học tập toàn khóa](docs/ke-hoach.md) – lộ trình 4 học kỳ, học phí từng kỳ, luận văn, tiếng Anh, lịch tuần
 - [Khung chương trình](docs/khung-chuong-trinh-pt2.md)
+- [Thông báo Phòng ĐT Sau đại học](docs/thong-bao-sdh.md) – nhật ký theo dõi, Claude kiểm tra mỗi ngày lúc 17g36
 - [Handoff](docs/handoff.md) – file tóm tắt để tiếp tục trong một cuộc trò chuyện mới với Claude
 
 ## Liên kết
