@@ -4,7 +4,7 @@ Nguồn: https://sdh.hcmus.edu.vn/ (mục "Thông báo mới"). Claude kiểm tr
 
 | Ngày đăng | Tiêu đề | Ghi chú | Link |
 |---|---|---|---|
-| – | Chưa có thông báo liên quan trên trang SĐH | – | – |
+| 18/12/2026 14:09 | Thông báo lịch học các lớp cao học khoá 36/2026 học phần 1 có phòng học | Kèm file Thoi-khoa-bieu-HP1-K36.xlsx; môn chưa có phòng sẽ cập nhật sau. Việc cần làm: mở file kiểm tra phòng MVL168 (thứ 7, 13g00) và phòng các môn còn lại. | [xem](https://sdh.hcmus.edu.vn/2026/12/18/thong-bao-lich-hoc-cac-lop-cao-hoc-khoa-36-2026-hoc-phan-1-co-phong-hoc/) |
 
 ## Nguồn khác
 

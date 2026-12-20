@@ -13,6 +13,7 @@ Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. N
 
 - Cả 4 môn đều có lớp trên Moodle. Email giảng viên có trong file thời khóa biểu gốc.
 - Ghi chú của trường: lớp nào chưa có phòng sẽ được cập nhật sau, học viên theo dõi trang web của Khoa/Bộ môn phụ trách chuyên ngành.
+- 18/12/2026: Phòng ĐT SĐH đăng file TKB HP1 khóa 36 có phòng học (https://sdh.hcmus.edu.vn/wp-content/uploads/2026/12/Thoi-khoa-bieu-HP1-K36.xlsx) – cần mở file để cập nhật phòng MVL168; môn chưa có phòng sẽ cập nhật sau.
 
 ## Thời gian
 
