@@ -4,6 +4,8 @@ Nguồn: https://sdh.hcmus.edu.vn/ (mục "Thông báo mới"). Claude kiểm tr
 
 | Ngày đăng | Tiêu đề | Ghi chú | Link |
 |---|---|---|---|
+| 22/12/2026 08:51 | Thông báo lịch nghỉ Tết Dương lịch và Tết Nguyên đán Đinh Mùi năm 2027 | Nghỉ Tết Dương lịch: thứ 6 01/01/2027. Nghỉ Tết Nguyên đán: 25/01 – 14/02/2027. **Buổi học T7 02/01 và CN 03/01/2027: liên hệ giảng viên từng môn để xác nhận lịch.** | [xem](https://sdh.hcmus.edu.vn/2026/12/22/thong-bao-lich-nghi-tet-duong-lich-va-tet-nguyen-dan-dinh-mui-nam-2027/) |
+| 21/12/2026 14:09 | Thông báo lịch học các lớp cao học khoá 36/2026 học phần 1 có phòng học (cập nhật mới) | File thời khóa biểu cập nhật lại (Thoi-khoa-bieu-HP1-K36.xlsx); cần mở file kiểm tra phòng MVL168 | [xem](https://sdh.hcmus.edu.vn/2026/12/21/thong-bao-lich-hoc-cac-lop-cao-hoc-khoa-36-2026-hoc-phan-1-co-phong-hoc/) |
 | 18/12/2026 14:09 | Thông báo lịch học các lớp cao học khoá 36/2026 học phần 1 có phòng học | Kèm file Thoi-khoa-bieu-HP1-K36.xlsx; môn chưa có phòng sẽ cập nhật sau. Việc cần làm: mở file kiểm tra phòng MVL168 (thứ 7, 13g00) và phòng các môn còn lại. | [xem](https://sdh.hcmus.edu.vn/2026/12/18/thong-bao-lich-hoc-cac-lop-cao-hoc-khoa-36-2026-hoc-phan-1-co-phong-hoc/) |
 
 ## Nguồn khác

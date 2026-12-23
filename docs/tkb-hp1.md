@@ -24,6 +24,8 @@ Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. N
 | Học chuyên môn (6 tuần) | 15/02/2027 – 28/03/2027 |
 | Thi kết thúc học phần | 05/04/2027 – 18/04/2027 |
 
+> Thông báo SĐH 22/12/2026: nghỉ Tết Dương lịch thứ 6 01/01/2027; buổi học thứ 7 02/01 và chủ nhật 03/01/2027 phải liên hệ giảng viên từng môn để xác nhận có học hay không.
+
 ## Ngày từng buổi
 
 Tự suy từ các khoảng thời gian trên (thời khóa biểu chỉ ghi thứ trong tuần); nếu giảng viên đổi lịch thì theo thông báo của lớp.
@@ -31,7 +33,7 @@ Tự suy từ các khoảng thời gian trên (thời khóa biểu chỉ ghi th�
 | Buổi | Thứ 7: MGD 8g30 · MVL168 13g00 | Chủ nhật: MVL153 8g30 · MNC 13g00 |
 |---|---|---|
 | 1 | 26/12/2026 | 27/12/2026 |
-| 2 | 02/01/2027 | 03/01/2027 |
+| 2 | 02/01/2027 ⚠️ xác nhận với GV | 03/01/2027 ⚠️ xác nhận với GV |
 | 3 | 09/01/2027 | 10/01/2027 |
 | 4 | 16/01/2027 | 17/01/2027 |
 | 5 | 23/01/2027 | 24/01/2027 |
