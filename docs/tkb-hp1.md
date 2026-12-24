@@ -1,19 +1,20 @@
 # Thời khóa biểu Học phần 1 – Lớp cao học khóa 36/2026
 
-Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. Nguồn: file thời khóa biểu chính thức "TKB_HP1_KHOA_36 - VLKT_GDVLTN" (nhận ngày 18/12/2026).
+Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. Nguồn: file thời khóa biểu chính thức "TKB_HP1_KHOA_36 - VLKT_GDVLTN" (nhận ngày 18/12/2026); cập nhật theo file "Thoi-khoa-bieu-HP1-K36-cap-nhat-24.12.2026" (24/12/2026).
 
 ## Các môn
 
 | STT | Mã | Môn | TC | Giảng viên | Ngày học | Phòng | Thi | Sĩ số |
 |---|---|---|---|---|---|---|---|---|
 | 1 | MGD | Phương pháp giảng dạy tích cực | 3 | TS. Vũ Quang Tuyên | Thứ 7 (8g30) | F111 | Vấn đáp | 21 |
-| 2 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 (13g00) | Chưa có | Vấn đáp | 20 |
-| 3 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật (8g30) | F205b | Vấn đáp | 20 |
+| 2 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 (13g00) | E305 | Seminar | 20 |
+| 3 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật (8g30) | F205b (riêng 27/12/2026: E306) | Vấn đáp | 20 |
 | 4 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật (13g00) | I92 | Vấn đáp | 20 |
 
 - Cả 4 môn đều có lớp trên Moodle. Email giảng viên có trong file thời khóa biểu gốc.
 - Ghi chú của trường: lớp nào chưa có phòng sẽ được cập nhật sau, học viên theo dõi trang web của Khoa/Bộ môn phụ trách chuyên ngành.
-- 18/12/2026: Phòng ĐT SĐH đăng file TKB HP1 khóa 36 có phòng học (https://sdh.hcmus.edu.vn/wp-content/uploads/2026/12/Thoi-khoa-bieu-HP1-K36.xlsx) – cần mở file để cập nhật phòng MVL168; môn chưa có phòng sẽ cập nhật sau.
+- 18/12/2026: Phòng ĐT SĐH đăng file TKB HP1 khóa 36 có phòng học (https://sdh.hcmus.edu.vn/wp-content/uploads/2026/12/Thoi-khoa-bieu-HP1-K36.xlsx) – môn chưa có phòng sẽ cập nhật sau.
+- 24/12/2026: TKB cập nhật – MVL168 có phòng E305, thi Seminar (trước ghi vấn đáp); MVL153 buổi 27/12/2026 học ở E306.
 
 ## Thời gian
 

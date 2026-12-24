@@ -91,7 +91,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | MGD | Phương pháp giảng dạy tích cực | 3 | TS. Vũ Quang Tuyên | Thứ 7 8g30 | F111 | vấn đáp | B.1 |
 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật 13g00 | I92 | vấn đáp | B.1 |
 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật 8g30 | F205B | vấn đáp | B.2 mục 2 |
-| MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 13g00 | Thông báo sau | vấn đáp | B.2 mục 10 |
+| MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 13g00 | E305 | seminar | B.2 mục 10 |
 
 ### 8.2 Học phí
 - Đơn giá chương trình thường: **1.655.000 đ/tín chỉ**.
@@ -146,7 +146,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | Item | Status | Version / location | Notes |
 |---|---|---|---|
 | Đăng ký HK1 | ✅ xong: 4 môn, 11 TC, khớp 100% thời khóa biểu chính thức | Student@HCMUS | – |
-| Thời khóa biểu HP1 | chính thức | `docs/tkb-hp1.md` | học 21/12/2026 – 24/01/2027 và 15/02 – 28/03/2027 (nghỉ Tết 25/01 – 14/02/2027); buổi đầu 26–27/12/2026; thi 05/04 – 18/04/2027; phòng MVL168 chưa có |
+| Thời khóa biểu HP1 | chính thức | `docs/tkb-hp1.md` | học 21/12/2026 – 24/01/2027 và 15/02 – 28/03/2027 (nghỉ Tết 25/01 – 14/02/2027); buổi đầu 26–27/12/2026; thi 05/04 – 18/04/2027; MVL168 phòng E305, thi seminar; MVL153 ngày 27/12 ở E306 (TKB cập nhật 24/12/2026) |
 | Đóng học phí HK1 | chưa | 21/12/2026 – 25/12/2026 | kiểm tra số tiền ở mục "Học phí" |
 | Kế hoạch toàn khóa | v1 | `docs/ke-hoach.md` | chỉnh mỗi kỳ theo danh sách lớp mở |
 | Khung chương trình | xong | `docs/khung-chuong-trinh-pt2.md` | – |
