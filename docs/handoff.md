@@ -91,7 +91,7 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 | MGD | Phương pháp giảng dạy tích cực | 3 | TS. Vũ Quang Tuyên | Thứ 7 8g30 | F111 | vấn đáp | B.1 |
 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật 13g00 | I92 | vấn đáp | B.1 |
 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật 8g30 | F205B | vấn đáp | B.2 mục 2 |
-| MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 13g00 | E305 | seminar | B.2 mục 10 |
+| MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 13g00 | I42 | seminar | B.2 mục 10 |
 
 ### 8.2 Học phí
 - Đơn giá chương trình thường: **1.655.000 đ/tín chỉ**.
