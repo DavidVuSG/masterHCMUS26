@@ -7,7 +7,7 @@ Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. N
 | STT | Mã | Môn | TC | Giảng viên | Ngày học | Phòng | Thi | Sĩ số |
 |---|---|---|---|---|---|---|---|---|
 | 1 | MGD | Phương pháp giảng dạy tích cực | 3 | TS. Vũ Quang Tuyên | Thứ 7 (8g30) | F111 | Vấn đáp | 21 |
-| 2 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 (13g00) | I42 | Seminar | 20 |
+| 2 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7 (13g00) | I42 (26/12: học E305; xác nhận lại các buổi sau) | Seminar | 20 |
 | 3 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật (8g30) | F205b (riêng 27/12/2026: E306) | Vấn đáp | 20 |
 | 4 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật (13g00) | I92 | Vấn đáp | 20 |
 
@@ -16,6 +16,7 @@ Ngành **Vật lý kỹ thuật – Giảng dạy vật lý thực nghiệm**. N
 - 18/12/2026: Phòng ĐT SĐH đăng file TKB HP1 khóa 36 có phòng học (https://sdh.hcmus.edu.vn/wp-content/uploads/2026/12/Thoi-khoa-bieu-HP1-K36.xlsx) – môn chưa có phòng sẽ cập nhật sau.
 - 24/12/2026: TKB cập nhật – MVL168 có phòng E305, thi Seminar (trước ghi vấn đáp); MVL153 buổi 27/12/2026 học ở E306.
 - 25/12/2026: TKB cập nhật lần nữa (file Thoi-khoa-bieu-HP1-K36-1.xlsx) – **MVL168 đổi sang phòng I42** (thay E305); MVL153 buổi 27/12/2026 vẫn học ở E306; MGD, MNC không đổi.
+- 26/12/2026: buổi IoT (MVL168) chiều 26/12 thực tế học ở **phòng E305** (học viên báo). Các buổi sau: theo dõi giảng viên thông báo, tạm ghi I42 theo TKB 25/12.
 
 ## Thời gian
 
