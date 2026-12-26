@@ -54,7 +54,7 @@ Thời điểm đăng ký đề tài và giảng viên hướng dẫn: theo thô
 | Ngày | Sáng | Chiều | Tối |
 |---|---|---|---|
 | Thứ 2 – thứ 6 | Đi làm | Đi làm | Tiếng Anh 60–90 phút (đến kỳ thi 01/2027); sau đó ôn bài và làm project IoT |
-| Thứ 7 | 8g30 · MGD · F111 | 13g00 · MVL168 (IoT) · E305 | Nghỉ |
+| Thứ 7 | 8g30 · MGD · F111 | 13g00 · MVL168 (IoT) · I42 | Nghỉ |
 | Chủ nhật | 8g30 · MVL153 (Vật lý quang) · F205B | 13g00 · MNC · I92 | 30 phút xem lại bài tuần, lên kế hoạch tuần sau |
 
 ## 6. Mốc thời gian

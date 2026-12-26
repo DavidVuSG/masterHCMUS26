@@ -12,7 +12,7 @@ Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC**
 | 1 | MGD | Phương pháp giảng dạy tích cực | 3 | TS. Vũ Quang Tuyên | Thứ 7, 8g30 | F111 | Vấn đáp | B.1 bắt buộc |
 | 2 | MNC | Phương pháp nghiên cứu khoa học | 2 | PGS.TS. Lê Công Hảo | Chủ nhật, 13g00 | I92 | Vấn đáp | B.1 bắt buộc |
 | 3 | MVL153 | Vật lý quang và ứng dụng | 3 | PGS.TS. Lê Vũ Tuấn Hùng | Chủ nhật, 8g30 | F205B (27/12: E306) | Vấn đáp | B.2 mục 2 |
-| 4 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7, 13g00 | E305 | Seminar | B.2 mục 10 |
+| 4 | MVL168 | Phát triển ứng dụng internet of things | 3 | TS. Nguyễn Chí Nhân | Thứ 7, 13g00 | I42 | Seminar | B.2 mục 10 |
 
 ### Thời gian học HP1 (theo thời khóa biểu chính thức)
 
@@ -29,7 +29,7 @@ Mỗi môn 11 buổi. Phòng theo TKB cập nhật 24/12/2026. Ngày từng bu�
 
 | | Sáng | Chiều |
 |---|---|---|
-| **Thứ 7** | 8g30 · MGD · F111 | 13g00 · MVL168 (IoT) · E305 |
+| **Thứ 7** | 8g30 · MGD · F111 | 13g00 · MVL168 (IoT) · I42 |
 | **Chủ nhật** | 8g30 · MVL153 (Vật lý quang) · F205B | 13g00 · MNC · I92 |
 
 ## Tiến độ tín chỉ (PT2 – tổng 57 TC)
