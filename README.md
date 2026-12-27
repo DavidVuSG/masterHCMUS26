@@ -19,11 +19,12 @@ Theo trang "Môn học đã đăng ký" trên Student@HCMUS: **4 môn · 11 TC**
 | Giai đoạn | Thời gian |
 |---|---|
 | Học chuyên môn (5 tuần) | 21/12/2026 – 24/01/2027 · **buổi đầu: thứ 7 26/12 và chủ nhật 27/12/2026** |
+| Nghỉ Tết Dương lịch | 01/01/2027 – 03/01/2027 (không học T7 02/01, CN 03/01) |
 | Nghỉ Tết Nguyên Đán | 25/01/2027 – 14/02/2027 |
 | Học chuyên môn (6 tuần) | 15/02/2027 – 28/03/2027 |
 | Thi kết thúc học phần | 05/04/2027 – 18/04/2027 |
 
-Mỗi môn 11 buổi. Phòng theo TKB cập nhật 24/12/2026. Ngày từng buổi: [docs/tkb-hp1.md](docs/tkb-hp1.md).
+Theo lịch còn 10 tuần học (nghỉ Tết Dương lịch 01–03/01/2027); buổi bù nếu có theo giảng viên. Phòng theo TKB cập nhật 25/12/2026. Ngày từng buổi: [docs/tkb-hp1.md](docs/tkb-hp1.md).
 
 ### Lịch tuần
 
